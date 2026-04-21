@@ -1,0 +1,155 @@
+
+> azure-nomad-suite@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.3.1
+   - Local:        http://localhost:3001
+   - Network:      http://172.20.10.3:3001
+
+ ✓ Starting...
+ ✓ Ready in 4s
+ ○ Compiling / ...
+ ✓ Compiled / in 3s (679 modules)
+ GET / 200 in 3650ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 1578ms (813 modules)
+ GET /dashboard 200 in 2313ms
+ ○ Compiling /templates ...
+ ✓ Compiled /templates in 687ms (820 modules)
+ GET /templates 200 in 850ms
+ ○ Compiling /analytics ...
+ ✓ Compiled /analytics in 687ms (861 modules)
+ GET /analytics 200 in 825ms
+ ○ Compiling /inbox ...
+ ✓ Compiled /inbox in 571ms (868 modules)
+ GET /inbox 200 in 700ms
+ GET /dashboard 200 in 40ms
+ GET /inbox 200 in 44ms
+ ○ Compiling /bookings ...
+ ✓ Compiled /bookings in 1162ms (820 modules)
+ GET /bookings 200 in 1449ms
+ ○ Compiling /bookings/invoice ...
+ ✓ Compiled /bookings/invoice in 738ms (827 modules)
+ GET /bookings/invoice 200 in 912ms
+ ○ Compiling /settings ...
+ ✓ Compiled /settings in 657ms (834 modules)
+ GET /settings 200 in 722ms
+ ○ Compiling /crm ...
+ ✓ Compiled /crm in 566ms (841 modules)
+ GET /crm 200 in 653ms
+ GET /bookings 200 in 29ms
+ GET /bookings/invoice 200 in 40ms
+ ○ Compiling /notifications ...
+ ✓ Compiled /notifications in 852ms (843 modules)
+ GET /notifications 200 in 1053ms
+ GET /notifications 200 in 43ms
+ ○ Compiling /staff ...
+ ✓ Compiled /staff in 885ms (845 modules)
+ GET /staff 200 in 1040ms
+ ○ Compiling /staff/new ...
+ ✓ Compiled /staff/new in 567ms (847 modules)
+ GET /staff/new 200 in 646ms
+ ✓ Compiled /bookings in 288ms (474 modules)
+ GET /bookings 200 in 364ms
+ GET /crm 200 in 26ms
+ ○ Compiling /crm/[id] ...
+ ✓ Compiled /crm/[id] in 589ms (854 modules)
+ GET /crm/1 200 in 2070ms
+ GET /crm/1 200 in 52ms
+ ○ Compiling /contacts ...
+ ✓ Compiled /contacts in 1001ms (851 modules)
+ GET /contacts 200 in 1223ms
+ GET /crm 200 in 34ms
+ ○ Compiling /campaigns ...
+ ✓ Compiled /campaigns in 937ms (853 modules)
+ GET /campaigns 200 in 1143ms
+ ○ Compiling /campaigns/new ...
+ ✓ Compiled /campaigns/new in 678ms (860 modules)
+ GET /campaigns/new 200 in 739ms
+ ✓ Compiled /templates in 473ms (474 modules)
+ GET /templates 200 in 624ms
+ ○ Compiling /ai-training ...
+ ✓ Compiled /ai-training in 1035ms (889 modules)
+ GET /ai-training 200 in 1210ms
+ GET /crm 200 in 34ms
+ GET /campaigns 200 in 28ms
+ GET /campaigns/new 200 in 32ms
+ ○ Compiling /analytics ...
+ ✓ Compiled /analytics in 668ms (509 modules)
+ GET /analytics 200 in 846ms
+ ○ Compiling /services ...
+ ✓ Compiled /services in 782ms (892 modules)
+ GET /services 200 in 943ms
+ ○ Compiling /services/new ...
+ ✓ Compiled /services/new in 618ms (894 modules)
+ GET /services/new 200 in 693ms
+ GET /services 200 in 25ms
+ ○ Compiling /staff ...
+ ✓ Compiled /staff in 825ms (509 modules)
+ GET /staff 200 in 1007ms
+ ✓ Compiled /ai-training in 483ms (511 modules)
+ GET /ai-training 200 in 621ms
+ ○ Compiling /whatsapp-sync ...
+ ✓ Compiled /whatsapp-sync in 1056ms (893 modules)
+ GET /whatsapp-sync 200 in 1246ms
+ ○ Compiling /audit-logs ...
+ ✓ Compiled /audit-logs in 706ms (893 modules)
+ GET /audit-logs 200 in 953ms
+ ○ Compiling /bookings ...
+ ✓ Compiled /bookings in 550ms (506 modules)
+ GET /bookings 200 in 693ms
+ ✓ Compiled /inbox in 483ms (511 modules)
+ GET /inbox 200 in 585ms
+ ○ Compiling /crm ...
+ ✓ Compiled /crm in 527ms (516 modules)
+ GET /crm 200 in 629ms
+ ○ Compiling /contacts ...
+ ✓ Compiled /contacts in 590ms (521 modules)
+ GET /contacts 200 in 696ms
+ GET /whatsapp-sync 200 in 40ms
+ GET /contacts 200 in 20ms
+ ○ Compiling /settings ...
+ ✓ Compiled /settings in 687ms (516 modules)
+ GET /settings 200 in 786ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 527ms (519 modules)
+ GET /dashboard 200 in 656ms
+ GET /inbox 200 in 25ms
+ GET /bookings 200 in 27ms
+ GET /crm 200 in 31ms
+ ○ Compiling /tickets ...
+ ✓ Compiled /tickets in 924ms (908 modules)
+ GET /tickets 200 in 1090ms
+ GET /contacts 200 in 54ms
+ GET /tickets 200 in 43ms
+ GET /inbox 200 in 23ms
+ GET /dashboard 200 in 31ms
+ GET /inbox 200 in 24ms
+ GET /bookings 200 in 33ms
+ GET /crm 200 in 28ms
+ GET /contacts 200 in 25ms
+ GET /tickets 200 in 45ms
+ ○ Compiling /campaigns ...
+ ✓ Compiled /campaigns in 618ms (524 modules)
+ GET /campaigns 200 in 708ms
+ ○ Compiling /ai-training ...
+ ✓ Compiled /ai-training in 627ms (526 modules)
+ GET /ai-training 200 in 732ms
+ GET /whatsapp-sync 200 in 42ms
+ ✓ Compiled /audit-logs in 357ms (528 modules)
+ GET /audit-logs 200 in 489ms
+ GET /tickets 200 in 44ms
+ GET /contacts 200 in 18ms
+ GET /crm 200 in 25ms
+ GET /bookings 200 in 24ms
+ GET /dashboard 200 in 29ms
+ GET /inbox 200 in 18ms
+ GET /bookings 200 in 17ms
+ GET /crm 200 in 20ms
+ GET /inbox 200 in 20ms
+ GET /dashboard 200 in 21ms
+ GET /inbox 200 in 32ms
+ GET /bookings 200 in 19ms
+ GET /ai-training 200 in 68ms
+ GET /crm 200 in 19ms
+ GET /bookings 200 in 20ms
